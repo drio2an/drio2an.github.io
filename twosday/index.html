@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Twosday – games for couples</title>
+<meta name="description" content="Twosday: six games for couples on one phone. No account, no ads, works offline. 18+.">
+<link rel="icon" href="/assets/twosday-icon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+  <a class="logo" href="/twosday/"><img src="/assets/twosday-icon.png" alt="" width="34" height="34" style="border-radius:10px">Twosday</a>
+  <nav class="lang" aria-label="Language" id="langs"></nav>
+</header>
+
+<div class="hero">
+  <img src="/assets/twosday-icon.png" alt="Twosday" width="120" height="120">
+  <div class="txt">
+    <h1 data-t="h1"></h1>
+    <p class="lead" data-t="lead"></p>
+    <span class="badge" data-t="soon"></span>
+  </div>
+</div>
+
+<h2 data-t="gamesH"></h2>
+<div class="grid" id="games"></div>
+
+<h2 data-t="whyH"></h2>
+<ul class="pts" id="why"></ul>
+
+<p class="note" data-t="adult"></p>
+
+<footer>
+  <span>© 2026 <a href="/">DRIO2AN SRL</a> · CUI 30955913</span>
+  <span><a href="/twosday/privacy/" data-t="privacy"></a> · <a href="mailto:contact@drio2an.ro">contact@drio2an.ro</a></span>
+</footer>
+</div>
+
+<script>
+const T={
+en:{h1:"Games for the two of you",lead:"Turn any evening into date night: six games for couples on one phone, from flirty to hot.",soon:"Coming soon to Google Play and the App Store",gamesH:"Six games in one app",whyH:"Made for the two of you",privacy:"Privacy policy",adult:"Twosday is intended for adults aged 18 and over. Always play with mutual consent and skip anything that doesn't feel right for you.",
+games:[["Truth or Dare","Questions and dares in three heat levels: Flirty, Passionate and Hot."],["Date-night Die","One roll gives you a plan for tonight, plus a twist."],["Spicy Dice","Three dice for an action, a spot and a time."],["Roulette","Take turns spinning the wheel: kisses, whispers, massages and more."],["Both Say Yes","Answer in secret. You only see the ideas you both like."],["Read My Mind","One chooses in secret, the other guesses."]],
+why:["No account, no sign-up, no ads","Everything stays on your phone and works offline","King and queen avatars, built-in timers","In English, Romanian, Spanish, French and German"]},
+ro:{h1:"Jocuri pentru voi doi",lead:"Transformă orice seară într-o întâlnire: șase jocuri pentru cupluri, pe un singur telefon, de la flirt la fierbinte.",soon:"În curând pe Google Play și App Store",gamesH:"Șase jocuri într-o singură aplicație",whyH:"Făcut pentru voi doi",privacy:"Politica de confidențialitate",adult:"Twosday este destinat adulților de peste 18 ani. Jucați mereu cu acordul amândurora și săriți peste orice nu vi se potrivește.",
+games:[["Adevăr sau provocare","Întrebări și provocări pe trei niveluri: Flirt, Pasional și Fierbinte."],["Zarul serii","O aruncare vă dă planul pentru diseară, plus un bonus."],["Zaruri picante","Trei zaruri pentru acțiune, zonă și timp."],["Ruleta","Învârtiți roata pe rând: săruturi, șoapte, masaje și altele."],["Dorințe secrete","Răspundeți pe ascuns. Vedeți doar ideile care vă plac amândurora."],["Ghicește-mă","Unul alege pe ascuns, celălalt ghicește."]],
+why:["Fără cont, fără înregistrare, fără reclame","Totul rămâne pe telefon și merge fără internet","Avatare de rege și regină, cronometru integrat","În română, engleză, spaniolă, franceză și germană"]},
+es:{h1:"Juegos para los dos",lead:"Convierte cualquier noche en una cita: seis juegos para parejas en un solo móvil, de coqueto a caliente.",soon:"Muy pronto en Google Play y App Store",gamesH:"Seis juegos en una app",whyH:"Pensado para vosotros dos",privacy:"Política de privacidad",adult:"Twosday está destinado a adultos de 18 años o más. Jugad siempre con el consentimiento de los dos y saltad todo lo que no os apetezca.",
+games:[["Verdad o reto","Preguntas y retos en tres niveles: Coqueto, Pasional y Caliente."],["Dado de la noche","Una tirada os da el plan para esta noche, con un extra."],["Dados picantes","Tres dados para una acción, una zona y un tiempo."],["Ruleta","Girad la ruleta por turnos: besos, susurros, masajes y más."],["Deseos secretos","Responded en secreto. Solo veis las ideas que os gustan a los dos."],["Adivíname","Uno elige en secreto y el otro adivina."]],
+why:["Sin cuenta, sin registro, sin anuncios","Todo se queda en el móvil y funciona sin conexión","Avatares de rey y reina, temporizador integrado","En español, inglés, rumano, francés y alemán"]},
+fr:{h1:"Des jeux pour vous deux",lead:"Transformez chaque soirée en rendez-vous : six jeux pour couples sur un seul téléphone, du flirt au brûlant.",soon:"Bientôt sur Google Play et l'App Store",gamesH:"Six jeux dans une seule app",whyH:"Pensé pour vous deux",privacy:"Politique de confidentialité",adult:"Twosday est destiné aux adultes de 18 ans et plus. Jouez toujours avec le consentement de chacun et passez tout ce qui ne vous convient pas.",
+games:[["Action ou vérité","Questions et actions sur trois niveaux : Flirt, Passion et Brûlant."],["Dé de la soirée","Un lancer vous donne le programme du soir, avec un bonus."],["Dés coquins","Trois dés pour une action, une zone et une durée."],["Roulette","Tournez la roue chacun votre tour : baisers, murmures, massages et plus."],["Désirs secrets","Répondez en secret. Vous ne voyez que les idées qui vous plaisent à tous les deux."],["Devine-moi","L'un choisit en secret, l'autre devine."]],
+why:["Pas de compte, pas d'inscription, pas de publicité","Tout reste sur votre téléphone et fonctionne hors ligne","Avatars de roi et de reine, chrono intégré","En français, anglais, roumain, espagnol et allemand"]},
+de:{h1:"Spiele für euch zwei",lead:"Mach aus jedem Abend ein Date: sechs Spiele für Paare auf einem Handy, von flirty bis heiß.",soon:"Bald bei Google Play und im App Store",gamesH:"Sechs Spiele in einer App",whyH:"Gemacht für euch zwei",privacy:"Datenschutzerklärung",adult:"Twosday richtet sich an Erwachsene ab 18 Jahren. Spielt immer im gegenseitigen Einverständnis und überspringt alles, was sich nicht richtig anfühlt.",
+games:[["Wahrheit oder Pflicht","Fragen und Aufgaben in drei Hitzestufen: Flirty, Leidenschaftlich und Heiß."],["Abendwürfel","Ein Wurf liefert den Plan für heute Abend, plus ein Extra."],["Heiße Würfel","Drei Würfel für Aktion, Stelle und Zeit."],["Roulette","Dreht abwechselnd am Rad: Küsse, Flüstern, Massagen und mehr."],["Geheime Wünsche","Antwortet heimlich. Ihr seht nur die Ideen, die euch beiden gefallen."],["Rate mal","Einer wählt heimlich, der andere rät."]],
+why:["Kein Konto, keine Anmeldung, keine Werbung","Alles bleibt auf dem Handy und funktioniert offline","König- und Königin-Avatare, eingebauter Timer","Auf Deutsch, Englisch, Rumänisch, Spanisch und Französisch"]}};
+const NAMES={en:"English",ro:"Română",es:"Español",fr:"Français",de:"Deutsch"};
+function pick(){const h=(location.hash||"").slice(1);if(T[h])return h;let s=null;try{s=localStorage.getItem("tw_lang")}catch(e){}if(T[s])return s;const n=(navigator.language||"en").slice(0,2).toLowerCase();return T[n]?n:"en"}
+function render(l){const t=T[l];document.documentElement.lang=l;
+document.querySelectorAll("[data-t]").forEach(e=>{e.textContent=t[e.dataset.t]});
+const g=document.getElementById("games");g.innerHTML="";t.games.forEach(([b,s])=>{const d=document.createElement("div");d.className="card";const x=document.createElement("b");x.textContent=b;const y=document.createElement("span");y.textContent=s;d.append(x,y);g.append(d)});
+const w=document.getElementById("why");w.innerHTML="";t.why.forEach(s=>{const li=document.createElement("li");li.textContent=s;w.append(li)});
+const p=document.querySelector('a[href="/twosday/privacy/"]');p.href="/twosday/privacy/#"+l;
+document.querySelectorAll("#langs button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l?"true":"false"));
+document.title="Twosday – "+t.h1;try{localStorage.setItem("tw_lang",l)}catch(e){}}
+const nav=document.getElementById("langs");Object.keys(T).forEach(k=>{const b=document.createElement("button");b.type="button";b.dataset.l=k;b.textContent=NAMES[k];b.addEventListener("click",()=>{history.replaceState(null,"","#"+k);render(k)});nav.append(b)});
+render(pick());
+</script>
+</body>
+</html>
